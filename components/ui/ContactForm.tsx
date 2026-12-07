@@ -53,12 +53,12 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-5 rounded-2xl border border-slate-200 bg-surface p-6 sm:p-8"
+      className="space-y-5 rounded-2xl border border-line bg-surface p-6 sm:p-8"
     >
       <div>
         <label
           htmlFor="contact-name"
-          className="block text-sm font-medium text-navy"
+          className="block text-sm font-medium text-ink"
         >
           Name
         </label>
@@ -69,14 +69,14 @@ export function ContactForm() {
           required
           autoComplete="name"
           placeholder="Your full name"
-          className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20"
+          className="mt-1.5 w-full rounded-lg border border-line bg-canvas px-4 py-2.5 text-sm text-ink placeholder:text-neutral-600 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25"
         />
       </div>
 
       <div>
         <label
           htmlFor="contact-email"
-          className="block text-sm font-medium text-navy"
+          className="block text-sm font-medium text-ink"
         >
           Email
         </label>
@@ -87,14 +87,14 @@ export function ContactForm() {
           required
           autoComplete="email"
           placeholder="you@example.com"
-          className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20"
+          className="mt-1.5 w-full rounded-lg border border-line bg-canvas px-4 py-2.5 text-sm text-ink placeholder:text-neutral-600 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25"
         />
       </div>
 
       <div>
         <label
           htmlFor="contact-subject"
-          className="block text-sm font-medium text-navy"
+          className="block text-sm font-medium text-ink"
         >
           Subject
         </label>
@@ -104,14 +104,14 @@ export function ContactForm() {
           type="text"
           required
           placeholder="Project inquiry, role, or question"
-          className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20"
+          className="mt-1.5 w-full rounded-lg border border-line bg-canvas px-4 py-2.5 text-sm text-ink placeholder:text-neutral-600 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25"
         />
       </div>
 
       <div>
         <label
           htmlFor="contact-message"
-          className="block text-sm font-medium text-navy"
+          className="block text-sm font-medium text-ink"
         >
           Message
         </label>
@@ -121,7 +121,7 @@ export function ContactForm() {
           rows={5}
           required
           placeholder="Write your message here..."
-          className="mt-1.5 w-full resize-y rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-royal focus:outline-none focus:ring-2 focus:ring-royal/20"
+          className="mt-1.5 w-full resize-y rounded-lg border border-line bg-canvas px-4 py-2.5 text-sm text-ink placeholder:text-neutral-600 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25"
         />
       </div>
 
@@ -129,7 +129,7 @@ export function ContactForm() {
         <p
           role="status"
           className={`text-sm font-medium ${
-            status === "error" ? "text-red-600" : "text-royal"
+            status === "error" ? "text-red-400" : "text-gold"
           }`}
         >
           {feedback}
@@ -139,7 +139,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex items-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-royal disabled:cursor-not-allowed disabled:opacity-60"
+        className="inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3 text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-gold-hover disabled:cursor-not-allowed disabled:opacity-60"
       >
         <span>{status === "submitting" ? "Sending..." : "Send Message"}</span>
         <span aria-hidden="true">&rarr;</span>

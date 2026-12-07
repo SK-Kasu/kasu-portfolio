@@ -1,12 +1,14 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-navy: #0B2D5B;
-  --color-royal: #2563EB;
-  --color-pale-blue: #E6F0FF;
-  --color-slate-body: #475569;
-  --color-muted: #94A3B8;
-  --color-surface: #FFFFFF;
+ --color-canvas: #000000;
+  --color-surface: #141414;
+  --color-surface-hover: #1c1c1c;
+  --color-gold: #ffbd39;
+  --color-gold-hover: #f5ad18;
+  --color-ink: #ffffff;
+  --color-muted: #9ca3af;
+  --color-line: #262626;
 
   --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-merriweather), Georgia, Cambria, "Times New Roman", serif;
@@ -16,7 +18,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    color: var(--color-navy);
+    color: var(--color-ink);
     background-color: var(--color-surface);
   }
 

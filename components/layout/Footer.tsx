@@ -8,16 +8,16 @@ interface FooterProps {
 
 export function Footer({ profile }: FooterProps) {
   return (
-    <footer className="border-t border-slate-200 bg-surface py-10">
+    <footer className="border-t border-line bg-canvas py-10">
       <div className="mx-auto flex max-w-5xl flex-col gap-6 px-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="space-y-1">
           <Link
             href="/"
-            className="font-serif text-xl font-bold tracking-tight text-navy"
+            className="font-serif text-xl font-bold tracking-tight text-ink transition-colors hover:text-gold"
           >
             {profile.brandMark}
           </Link>
-          <p className="text-sm text-slate-body">
+          <p className="text-sm text-muted">
             {profile.name} ({profile.displayName}) — {profile.tagline}
           </p>
         </div>
@@ -28,7 +28,7 @@ export function Footer({ profile }: FooterProps) {
         >
           <a
             href={`mailto:${profile.email}`}
-            className="mr-2 text-sm font-medium text-slate-body transition-colors hover:text-navy"
+            className="mr-2 text-sm font-medium text-muted transition-colors hover:text-gold"
           >
             Email
           </a>
@@ -41,7 +41,7 @@ export function Footer({ profile }: FooterProps) {
               rel="noopener noreferrer"
               aria-label={social.platform}
               title={social.platform}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-surface text-navy transition-colors hover:border-navy hover:bg-pale-blue/50 hover:text-royal"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:border-gold hover:text-gold"
             >
               <SocialIcon platform={social.platform} className="h-4 w-4" />
             </a>

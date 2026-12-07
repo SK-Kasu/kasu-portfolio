@@ -12,21 +12,21 @@ export function ContactSection({ profile, whatsappUrl }: ContactSectionProps) {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="py-20 sm:py-28"
+      className="border-t border-line py-20 sm:py-28"
     >
       <div className="mx-auto max-w-5xl px-6">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-start">
           <div>
-            <p className="font-mono text-xs font-medium uppercase tracking-wider text-royal">
+            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-gold">
               Contact
             </p>
             <h2
               id="contact-heading"
-              className="mt-2 font-serif text-3xl font-bold tracking-tight text-navy sm:text-4xl"
+              className="mt-2 font-serif text-3xl font-bold tracking-tight text-ink sm:text-4xl"
             >
               Let&apos;s discuss a project or role.
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-slate-body">
+            <p className="mt-4 text-base leading-relaxed text-muted">
               Available for junior software engineering opportunities, IT support and networking roles, and practical web development builds.
             </p>
 
@@ -35,15 +35,15 @@ export function ContactSection({ profile, whatsappUrl }: ContactSectionProps) {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center rounded-full border border-slate-300 bg-surface px-6 py-3 text-sm font-medium text-navy transition-colors hover:border-navy hover:bg-pale-blue/50"
+                className="inline-flex items-center rounded-full border border-white/25 bg-transparent px-6 py-3 text-xs font-bold uppercase tracking-wider text-ink transition-colors hover:border-gold hover:text-gold"
               >
                 WhatsApp
               </a>
             </div>
 
             {profile.socials.length > 0 && (
-              <div className="mt-10 border-t border-slate-200 pt-6">
-                <p className="font-mono text-xs uppercase tracking-wider text-slate-body">
+              <div className="mt-10 border-t border-line pt-6">
+                <p className="font-mono text-xs uppercase tracking-widest text-muted">
                   Elsewhere online
                 </p>
                 <ul
@@ -58,7 +58,7 @@ export function ContactSection({ profile, whatsappUrl }: ContactSectionProps) {
                         rel="noopener noreferrer"
                         aria-label={social.platform}
                         title={social.platform}
-                        className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-surface text-navy transition-colors hover:border-navy hover:bg-pale-blue/50 hover:text-royal"
+                        className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:border-gold hover:text-gold"
                       >
                         <SocialIcon platform={social.platform} />
                       </a>
