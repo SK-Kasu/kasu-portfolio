@@ -135,7 +135,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     role: "BSc. Computer Science ",
     organization: "Undergraduate Studies",
     location: "Kenya",
-    period: "Expected Completion: Dec 2027",
+    period: "Expected Completion: November 2026",
     highlights: [
       "Core coursework in software engineering, computer networks, relational databases, and operating systems.",
     ],
