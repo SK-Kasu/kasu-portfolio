@@ -1,4 +1,5 @@
 import type { Profile } from "@/types/portfolio";
+import { SocialIcon } from "@/components/ui/SocialIcon";
 
 interface ContactSectionProps {
   profile: Profile;
@@ -53,7 +54,7 @@ export function ContactSection({ profile, whatsappUrl }: ContactSectionProps) {
               </p>
               <ul
                 aria-label="Social profiles"
-                className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2"
+                className="mt-4 flex flex-wrap items-center gap-3"
               >
                 {profile.socials.map((social) => (
                   <li key={social.platform}>
@@ -61,12 +62,11 @@ export function ContactSection({ profile, whatsappUrl }: ContactSectionProps) {
                       href={social.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-sm font-medium text-navy transition-colors hover:text-royal"
+                      aria-label={social.platform}
+                      title={social.platform}
+                      className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-surface text-navy transition-colors hover:border-navy hover:bg-pale-blue/50 hover:text-royal"
                     >
-                      <span>{social.platform}</span>
-                      <span className="font-mono text-xs text-slate-body">
-                        ({social.handle})
-                      </span>
+                      <SocialIcon platform={social.platform} />
                     </a>
                   </li>
                 ))}
