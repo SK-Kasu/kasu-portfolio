@@ -76,7 +76,7 @@ export function AboutSection({ profile, focusAreas }: AboutSectionProps) {
             <div className="relative">
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute -top-6 left-0 select-none font-serif text-6xl font-bold tracking-tight text-white/[0.04] sm:text-7xl"
+                className="pointer-events-none absolute -top-6 left-0 select-none font-serif text-6xl font-bold tracking-tight text-white/4 sm:text-7xl"
               >
                 About
               </span>
