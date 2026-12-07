@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Profile } from "@/types/portfolio";
+import { SocialIcon } from "@/components/ui/SocialIcon";
 
 interface FooterProps {
   profile: Profile;
@@ -23,23 +24,26 @@ export function Footer({ profile }: FooterProps) {
 
         <nav
           aria-label="Footer social and contact links"
-          className="flex flex-wrap items-center gap-6 text-sm font-medium text-slate-body"
+          className="flex flex-wrap items-center gap-3"
         >
           <a
             href={`mailto:${profile.email}`}
-            className="transition-colors hover:text-navy"
+            className="mr-2 text-sm font-medium text-slate-body transition-colors hover:text-navy"
           >
             Email
           </a>
+
           {profile.socials.map((social) => (
             <a
               key={social.platform}
               href={social.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors hover:text-navy"
+              aria-label={social.platform}
+              title={social.platform}
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-surface text-navy transition-colors hover:border-navy hover:bg-pale-blue/50 hover:text-royal"
             >
-              {social.platform}
+              <SocialIcon platform={social.platform} className="h-4 w-4" />
             </a>
           ))}
         </nav>
