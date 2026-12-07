@@ -8,29 +8,32 @@ export function HeroSection({ profile }: HeroSectionProps) {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="border-b border-slate-200/80 py-20 sm:py-28"
+      className="border-b border-line py-24 sm:py-32"
     >
       <div className="mx-auto max-w-5xl px-6">
-        <div className="max-w-2xl">
-          <p className="text-lg font-medium text-royal sm:text-xl">
-            Hi, I&apos;m {profile.displayName}.
+        <div className="max-w-3xl">
+          <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+            Hello!
           </p>
 
           <h1
             id="hero-heading"
-            className="mt-3 font-serif text-4xl font-bold tracking-tight text-navy sm:text-5xl sm:leading-[1.15]"
+            className="mt-3 font-serif text-4xl font-bold tracking-tight text-ink sm:text-6xl sm:leading-[1.1]"
           >
-            {profile.headline}
+            I&apos;m <span className="text-gold">{profile.displayName}</span>
+            <span className="mt-3 block font-sans text-xl font-normal text-ink/90 sm:text-2xl">
+              {profile.headline}
+            </span>
           </h1>
 
-          <p className="mt-6 text-base leading-relaxed text-slate-body sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
             {profile.bio}
           </p>
 
-          <div className="mt-9 flex flex-wrap items-center gap-4">
+          <div className="mt-10 flex flex-wrap items-center gap-4">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-royal"
+              className="inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-gold-hover"
             >
               <span>View My Work</span>
               <span aria-hidden="true">&rarr;</span>
@@ -38,7 +41,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
             <a
               href="#contact"
-              className="inline-flex items-center rounded-full border border-slate-300 bg-surface px-6 py-3 text-sm font-medium text-navy transition-colors hover:border-navy hover:bg-pale-blue/50"
+              className="inline-flex items-center rounded-full border border-white/25 bg-transparent px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-ink transition-colors hover:border-gold hover:text-gold"
             >
               Get in Touch
             </a>

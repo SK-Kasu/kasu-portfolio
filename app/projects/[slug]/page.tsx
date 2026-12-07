@@ -47,27 +47,27 @@ export default async function ProjectDetailPage({
       <div className="mx-auto max-w-3xl px-6">
         <Link
           href="/#projects"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-royal transition-colors hover:text-navy"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-gold transition-colors hover:text-gold-hover"
         >
           <span aria-hidden="true">&larr;</span>
           <span>Back to projects</span>
         </Link>
 
-        <header className="mt-8 border-b border-slate-200 pb-8">
+        <header className="mt-8 border-b border-line pb-8">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="font-mono text-xs text-slate-body">
+            <span className="font-mono text-xs text-muted">
               {project.category}
             </span>
-            <span className="bg-pale-blue px-2.5 py-0.5 font-mono text-xs font-medium text-navy">
+            <span className="rounded-full border border-gold/30 bg-gold/10 px-2.5 py-0.5 font-mono text-xs font-medium text-gold">
               {project.status}
             </span>
           </div>
 
-          <h1 className="mt-4 font-serif text-3xl font-bold tracking-tight text-navy sm:text-4xl">
+          <h1 className="mt-4 font-serif text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             {project.title}
           </h1>
 
-          <p className="mt-4 text-lg leading-relaxed text-slate-body">
+          <p className="mt-4 text-lg leading-relaxed text-muted">
             {project.summary}
           </p>
         </header>
@@ -76,11 +76,11 @@ export default async function ProjectDetailPage({
           <section aria-labelledby="overview-heading">
             <h2
               id="overview-heading"
-              className="font-mono text-xs font-semibold uppercase tracking-wider text-royal"
+              className="font-mono text-xs font-semibold uppercase tracking-widest text-gold"
             >
               Technical Overview
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-slate-body">
+            <p className="mt-3 text-base leading-relaxed text-muted">
               {project.details}
             </p>
           </section>
@@ -88,7 +88,7 @@ export default async function ProjectDetailPage({
           <section aria-labelledby="stack-heading">
             <h2
               id="stack-heading"
-              className="font-mono text-xs font-semibold uppercase tracking-wider text-royal"
+              className="font-mono text-xs font-semibold uppercase tracking-widest text-gold"
             >
               Technology Stack
             </h2>
@@ -96,7 +96,7 @@ export default async function ProjectDetailPage({
               {project.stack.map((tech) => (
                 <li
                   key={tech}
-                  className="border border-slate-200 px-3 py-1 font-mono text-xs text-navy"
+                  className="rounded border border-line bg-surface px-3 py-1 font-mono text-xs text-ink"
                 >
                   {tech}
                 </li>
@@ -105,13 +105,13 @@ export default async function ProjectDetailPage({
           </section>
 
           {(project.repoUrl || project.liveUrl) && (
-            <div className="flex flex-wrap items-center gap-4 border-t border-slate-200 pt-8">
+            <div className="flex flex-wrap items-center gap-4 border-t border-line pt-8">
               {project.repoUrl && (
                 <a
                   href={project.repoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-royal"
+                  className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-gold-hover"
                 >
                   <span>View Source Repository</span>
                   <span aria-hidden="true">&rarr;</span>
@@ -123,7 +123,7 @@ export default async function ProjectDetailPage({
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-full border border-slate-300 px-5 py-2.5 text-sm font-medium text-navy transition-colors hover:border-navy"
+                  className="inline-flex items-center rounded-full border border-white/25 px-6 py-3 text-xs font-bold uppercase tracking-wider text-ink transition-colors hover:border-gold hover:text-gold"
                 >
                   Live Deployment
                 </a>

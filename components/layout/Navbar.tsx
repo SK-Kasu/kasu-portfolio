@@ -6,18 +6,18 @@ interface NavbarProps {
 
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
-  { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
+  { label: "About", href: "/#about" },
+  { label: "Projects", href: "/#projects" },
 ] as const;
 
 export function Navbar({ brandMark }: NavbarProps) {
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-surface/95 backdrop-blur-xs">
+    <header className="sticky top-0 z-40 border-b border-line bg-canvas/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link
           href="/"
           aria-label="Suleiman Onyango — Home"
-          className="font-serif text-2xl font-bold tracking-tight text-navy transition-colors hover:text-royal"
+          className="font-serif text-2xl font-bold tracking-tight text-ink transition-colors hover:text-gold"
         >
           {brandMark}
         </Link>
@@ -28,7 +28,7 @@ export function Navbar({ brandMark }: NavbarProps) {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-sm font-medium text-slate-body transition-colors hover:text-navy"
+                  className="text-sm font-medium text-muted transition-colors hover:text-gold"
                 >
                   {item.label}
                 </Link>
@@ -36,13 +36,13 @@ export function Navbar({ brandMark }: NavbarProps) {
             ))}
           </ul>
 
-          <a
-            href="#contact"
-            className="inline-flex items-center gap-1.5 rounded-full bg-navy px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-royal"
+          <Link
+            href="/#contact"
+            className="inline-flex items-center gap-1.5 rounded-full bg-gold px-5 py-2 text-xs font-bold uppercase tracking-wider text-black transition-colors hover:bg-gold-hover"
           >
             <span>Contact</span>
             <span aria-hidden="true">&rarr;</span>
-          </a>
+          </Link>
         </nav>
       </div>
     </header>
