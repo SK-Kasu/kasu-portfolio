@@ -4,6 +4,11 @@ import type {
   ExperienceItem,
   FocusArea,
 } from "@/types/portfolio";
+export interface SkillCategory {
+  id: string;
+  title: string;
+  skills: string[];
+}
 
 export const PROFILE_DATA: Profile = {
   socials: [
